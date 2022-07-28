@@ -3,6 +3,8 @@
 | ------ | ---- | ------------ | ------- |
 | id | increments() | S |  |
 | name | string(255) | S | nome da categoria |
+| image_url | string(255) | S |  |
+| color | string(255) | S |  |
 | status | string(10) | S | ATIVO, INATIVO |
 
 ### Tabela de Usuários (users) ###
