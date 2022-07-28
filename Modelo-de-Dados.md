@@ -15,6 +15,7 @@
 | email | string(255) | S | único |
 | password | string(255) | S |  |
 | type | string(30) | S | EMPRESA, CLIENTE, ADMIN |
+| scores | integer | S | dafault: 0 |
 | phone | string(20) | N |  |
 | status | string(10) | N | ATIVO, INATIVO |
 | indication_code | string(10) | S | código de indicação, único |
