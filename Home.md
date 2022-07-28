@@ -1,1 +1,1 @@
-ert
+[Menus do Sistema](https://github.com/jmoreirafilho/BetClube/wiki/Menus-do-Sistema)
