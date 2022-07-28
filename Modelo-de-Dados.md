@@ -3,7 +3,7 @@
 | ------ | ---- | ------------ | ------- |
 | id | increments() | S |  |
 | name | string(255) | S | nome da categoria |
-| image_url | string(255) | S | url de um banner para a categoria |
+| image_url | string(255) | S | url de um banner para a categoria (futebol, basquete, cantos, ...) |
 | icon_url | string(255) | S | url do icone do menu para a categoria |
 | status | string(10) | S | ATIVO, INATIVO |
 
