@@ -28,4 +28,4 @@
 | user_id | fk:users.id | S | id do usuário afiliado |
 | affiliation_id | fk:users.id | S | id da empresa (usuário) |
 | last_affiliation | date | N | data da ultima filiação |
-| status | varchar2(10) | S | ATIVO, INATIVO |
+| status | string(10) | S | ATIVO, INATIVO |
