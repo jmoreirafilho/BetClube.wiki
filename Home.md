@@ -1,4 +1,4 @@
-### Menu do Cliente ###
+### Menus do Cliente ###
 **1. Minhas Indicações**
 Lista de pessoas que foram indicadas e se afiliaram a um grupo, além dos detalhes da filiação.
 
@@ -11,7 +11,7 @@ Tela onde serão exibidas todas as empresas e ao clicar em uma delas serão exib
 **4. Cadastro de Novos Usuários**
 Tela onde será possível se cadastrar na plataforma. Caso a url venha com um parâmetro de indicação e o código do anuncio, o campo CÓDIGO DA INDICAÇÃO já será preenchido automaticamente. Todo novo cadastro com indicação gera um registro na tabela INDICAÇÃO e ao ser confirmado pela empresa, o usuário que indicou ganhará 1 ponto por indicação.
 
-### Menu da Empresa ###
+### Menus da Empresa ###
 **1. Meus Anúncios**
 Tela para alterar imagens e descrições do anúncio da empresa
 
