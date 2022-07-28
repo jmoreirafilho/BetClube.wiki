@@ -19,7 +19,6 @@
 | phone | string(20) | N |  |
 | status | string(10) | N | ATIVO, INATIVO |
 | indication_code | string(10) | S | código de indicação, único |
-| category_id | fk:categories.id | N | id da categoria do afiliado |
 
 ### Tabela de Empresas (companies) ###
 | Coluna | Tipo | Obrigatório? | Obs |
@@ -35,6 +34,7 @@
 | discord_url | string(255)  | N | url do discord da empresa |
 | site_url | string(255) | N | url do site da empresa |
 | email | string(255) | N | email da empresa |
+| category_id | fk:categories.id | N | id da categoria do afiliado |
 
 ### Tabela de Afiliações da Empresa (company_affiliations) ###
 | Coluna | Tipo | Obrigatório? | Obs |
