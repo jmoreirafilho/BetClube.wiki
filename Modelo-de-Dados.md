@@ -35,7 +35,7 @@
 | discord_url | string(255)  | N | url do discord da empresa |
 | site_url | string(255) | N | url do site da empresa |
 
-### Tabela de Afiliações do Usuário (user_affiliations) ###
+### Tabela de Afiliações da Empresa (company_affiliations) ###
 | Coluna | Tipo | Obrigatório? | Obs |
 | ------ | ---- | ------------ | ------- |
 | id | increments() | S |  |
