@@ -52,3 +52,15 @@
 | company_id | fk:companies.id | S | id da empresa |
 | url | string(255) | S | url da imagem |
 | type | string(10) | S | BANNER (aparece menor), HEADER (aparece ao abrir a empresa) |
+
+### Tabela de Prêmios da Empresa (company_gifts) ###
+| Coluna | Tipo | Obrigatório? | Obs |
+| ------ | ---- | ------------ | ------- |
+| id | increments() | S |  |
+| company_id| fk:companies.id | S | id da empresa |
+| image_1_url | string(255) | S | imagem do prêmio |
+| image_2_url | string(255) | N | imagem do prêmio |
+| image_3_url | string(255) | N | imagem do prêmio |
+| price | integer | S | valor do premio |
+| description | text(1500) | N | descrição do prêmio |
+| status | string(10) | S | ATIVO, INATIVO |
