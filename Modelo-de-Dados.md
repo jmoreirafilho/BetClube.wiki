@@ -3,8 +3,8 @@
 | ------ | ---- | ------------ | ------- |
 | id | increments() | S |  |
 | name | string(255) | S | nome da categoria |
-| image_url | string(255) | S |  |
-| icon_url | string(255) | S |  |
+| image_url | string(255) | S | url de um banner para a categoria |
+| icon_url | string(255) | S | url do icone do menu para a categoria |
 | status | string(10) | S | ATIVO, INATIVO |
 
 ### Tabela de Usuários (users) ###
