@@ -34,6 +34,7 @@
 | telegram | string(20) | N | telegram da empresa |
 | discord_url | string(255)  | N | url do discord da empresa |
 | site_url | string(255) | N | url do site da empresa |
+| email | string(255) | N | email da empresa |
 
 ### Tabela de Afiliações da Empresa (company_affiliations) ###
 | Coluna | Tipo | Obrigatório? | Obs |
