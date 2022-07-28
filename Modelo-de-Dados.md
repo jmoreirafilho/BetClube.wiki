@@ -1,14 +1,22 @@
+### Categorias de Empresas (categories) ###
+| Coluna | Tipo | Obrigatório? | Obs |
+| ------ | ---- | ------------ | ------- |
+| id | increments() | S |  |
+| name | string(255) | S | nome da categoria |
+| status | string(10) | S | ATIVO, INATIVO |
+
 ### Tabela de Usuários (users) ###
 | Coluna | Tipo | Obrigatório? | Obs |
 | ------ | ---- | ------------ | ------- |
 | id | increments() | S |  |
-| name | varchar2(255) | S |  |
-| email | varchar2(255) | S | único |
-| password | varchar2(255) | S |  |
-| type | varchar2(30) | S | EMPRESA, CLIENTE, ADMIN |
-| phone | varchar2(20) | N |  |
-| status | varchar2(10) | N | ATIVO, INATIVO |
-| indication_code | varchar2(10) | S | código de indicação, único |
+| name | string(255) | S |  |
+| email | string(255) | S | único |
+| password | string(255) | S |  |
+| type | string(30) | S | EMPRESA, CLIENTE, ADMIN |
+| phone | string(20) | N |  |
+| status | string(10) | N | ATIVO, INATIVO |
+| indication_code | string(10) | S | código de indicação, único |
+| category_id | fk:categories.id | N | id da categoria do afiliado |
 
 ### Tabela de Afiliações do Usuário (user_affiliations) ###
 | Coluna | Tipo | Obrigatório? | Obs |
