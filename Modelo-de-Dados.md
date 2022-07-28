@@ -44,7 +44,7 @@
 | last_affiliation | date | N | data da ultima filiação |
 | status | string(10) | S | ATIVO, INATIVO |
 
-### Tabela de Urls da Empresa (company_images) ###
+### Tabela de Imagens da Empresa (company_images) ###
 | Coluna | Tipo | Obrigatório? | Obs |
 | ------ | ---- | ------------ | ------- |
 | id | increments() | S |  |
