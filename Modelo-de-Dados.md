@@ -21,11 +21,33 @@
 | indication_code | string(10) | S | código de indicação, único |
 | category_id | fk:categories.id | N | id da categoria do afiliado |
 
+### Tabela de Empresas (companies) ###
+| Coluna | Tipo | Obrigatório? | Obs |
+| ------ | ---- | ------------ | ------- |
+| id | increments() | S |  |
+| name | string(255) | S |  |
+| description | text(3000) | N | |
+| responsible_id | fk:users.id | S | ID do usuário responsável |
+| color | string(255) | S | cor tema da empresa |
+| phone | string(20) | N | telefone da empresa |
+| whatsapp | string(20) | N | whatsapp da empresa |
+| telegram | string(20) | N | telegram da empresa |
+| discord_url | string(255)  | N | url do discord da empresa |
+| site_url | string(255) | N | url do site da empresa |
+
 ### Tabela de Afiliações do Usuário (user_affiliations) ###
 | Coluna | Tipo | Obrigatório? | Obs |
 | ------ | ---- | ------------ | ------- |
 | id | increments() | S |  |
 | user_id | fk:users.id | S | id do usuário afiliado |
-| affiliation_id | fk:users.id | S | id da empresa (usuário) |
+| company_id | fk:companies.id | S | id da empresa |
 | last_affiliation | date | N | data da ultima filiação |
 | status | string(10) | S | ATIVO, INATIVO |
+
+### Tabela de Urls da Empresa (company_images) ###
+| Coluna | Tipo | Obrigatório? | Obs |
+| ------ | ---- | ------------ | ------- |
+| id | increments() | S |  |
+| company_id | fk:companies.id | S | id da empresa |
+| url | string(255) | S | url da imagem |
+| type | string(10) | S | BANNER (aparece menor), HEADER (aparece ao abrir a empresa) |
